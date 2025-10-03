@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="8dp"
+    android:gravity="center"
+    >
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+
+        >
+
+        <TextView
+            android:id="@+id/textview7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="your about"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/textview8"
+            android:text="Meter number"
+            android:layout_below="@+id/textview7"
+            android:layout_marginTop="10dp"
+            android:textSize="18sp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/textview9"
+            android:text="units"
+            android:layout_below="@+id/textview8"
+            android:layout_marginTop="5dp"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/textview10"
+            android:text="amount"
+            android:layout_below="@+id/textview9"
+            android:layout_marginTop="5dp"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/textview11"
+            android:text="phone number"
+            android:layout_below="@+id/textview10"
+            android:textSize="18sp"
+            android:layout_marginTop="5dp"/>
+
+        <Button
+            android:id="@+id/cancel_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/textview11"
+            android:onClick="cancel"
+            android:text="cancel"
+            android:textSize="15dp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#C3C7C3"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/confirm_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/textview11"
+            android:layout_alignParentRight="true"
+            android:onClick="confirm"
+            android:text="confirm"
+            android:textSize="15dp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2B592C"
+            android:layout_marginTop="16dp"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

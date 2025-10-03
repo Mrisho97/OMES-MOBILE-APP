@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <TextView
+        android:id="@+id/otpmessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="70dp"
+        android:padding="20dp"
+        android:paddingStart="40dp"
+        android:text="OMES has sent your verification code, your OTP will be valid in 3 minutes. Please check your messages and use the code before it expires."
+        android:textSize="15dp"
+
+
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/enterotp"
+        android:text="Verify OTP here"
+        android:layout_marginTop="12dp"
+        android:textSize="17dp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_below="@+id/otpmessage"
+        />
+
+    <com.chaos.view.PinView
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:id="@+id/pinview"
+        android:layout_marginTop="25dp"
+        android:layout_below="@+id/enterotp"
+        android:layout_centerHorizontal="true"
+        android:inputType="number"
+        android:elevation="10dp"
+        app:itemWidth="40dp"
+        app:itemHeight="40dp"
+        app:itemCount="5"
+        app:itemRadius="3dp"
+        app:itemSpacing="5dp"
+        android:textSize="20dp"
+        style="@style/PinWidget.PinView"
+        app:lineColor="#2B592C"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/resendtext"
+        android:text="Didn't recieve OTP?,"
+        android:textSize="15dp"
+        android:layout_below="@+id/pinview"
+        android:paddingTop="30dp"
+        android:layout_marginStart="80dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/resendlistener"
+        android:text="resend OTP"
+        android:textAlignment="center"
+        android:textSize="15dp"
+        android:layout_below="@+id/pinview"
+        android:layout_toRightOf="@id/resendtext"
+        android:paddingTop="30dp"
+        android:layout_marginStart="10dp"
+        android:textColor="#2B592C"
+
+        />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:id="@+id/verifybutton"
+        android:onClick="verifybutton"
+        android:layout_below="@id/resendtext"
+        android:layout_marginStart="80dp"
+        android:layout_marginEnd="80dp"
+        android:layout_marginTop="20dp"
+        android:text="Verify OTP"
+        android:textSize="15dp"
+        android:background="#2B592C"/>
+
+
+
+
+</RelativeLayout>

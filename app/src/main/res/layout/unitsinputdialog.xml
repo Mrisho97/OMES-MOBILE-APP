@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="8dp"
+    android:gravity="center"
+    >
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+
+        >
+
+        <TextView
+            android:id="@+id/textview1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="recivermeternumber"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/textview2"
+            android:text="name"
+            android:layout_below="@+id/textview1"
+            android:layout_marginTop="10dp"
+            android:textSize="18sp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/textview3"
+            android:text="tolaunitssender"
+            android:layout_below="@+id/textview2"
+            android:layout_marginTop="25dp"
+            android:layout_marginStart="8dp"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/textview4"
+            android:text="Enter the amount of credits you want to transfer"
+            android:layout_below="@+id/textview3"
+            android:layout_marginTop="5dp"
+            android:textSize="18sp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/units_input_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Units"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            app:boxStrokeColor="@color/stroke_color"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_below="@+id/textview4">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/units_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Button
+            android:id="@+id/cancel_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/units_input_layout"
+            android:onClick="cancel"
+            android:text="cancel"
+            android:textSize="15dp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#C3C7C3"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/send_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/units_input_layout"
+            android:layout_alignParentRight="true"
+            android:onClick="send"
+            android:text="Send"
+            android:textSize="15dp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2B592C"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="8dp"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

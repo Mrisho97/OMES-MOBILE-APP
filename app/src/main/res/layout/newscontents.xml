@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/news_heading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="heading"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_below="@+id/news_time"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/news_time"
+            android:text="news time"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="5dp"
+            android:textSize="10sp"/>
+
+        <TextView
+            android:id="@+id/news_description"            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Description"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:layout_marginBottom="10dp"
+            android:textIsSelectable="true"
+            android:layout_below="@+id/news_heading"
+            android:layout_marginTop="10dp"
+            android:textSize="15sp"
+            android:textStyle="italic"
+            android:textColor="#2B592C"/>
+
+
+    </RelativeLayout>
+
+
+</LinearLayout>

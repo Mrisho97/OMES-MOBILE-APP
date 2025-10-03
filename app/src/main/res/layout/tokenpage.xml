@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    tools:ignore="ExtraText"
+    >
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:background="#2B592C"
+        android:paddingTop="20dp"
+        android:theme="@style/ThemeOverlay.AppCompat.ActionBar"
+        >
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:id="@+id/text_view_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tokens"
+                android:textSize="18sp"
+                android:textColor="#ffffff"
+                android:layout_alignParentTop="true" />
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/tokenrecycle"
+        />
+
+    <TextView
+        android:id="@+id/no_tokens_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No token(s) found"
+        android:textSize="18sp"
+        android:layout_marginTop="70dp"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+</LinearLayout>

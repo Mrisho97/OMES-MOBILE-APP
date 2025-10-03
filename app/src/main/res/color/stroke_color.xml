@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Focused state (when typing) -->
+    <item android:color="#2B592C" android:state_focused="true" />
+    <!-- Default unfocused state -->
+    <item android:color="#2B592C" android:state_enabled="true" />
+    <item android:color="#FFFFFF" android:state_enabled="false" /> <!-- Visible color for dark background -->
+</selector>

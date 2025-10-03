@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="8dp"
+    android:layout_marginTop="0dp"
+    android:clipToOutline="true"
+    android:background="@drawable/rounded_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@android:color/transparent"
+        >
+
+
+        <TextView
+            android:id="@+id/chooseoperation"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Choose Operation"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_margin="10dp"
+            />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DCDCDC"
+            android:layout_marginTop="0dp"
+            android:layout_marginBottom="8dp"/>
+
+        <GridView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/buydatagrid"
+            android:numColumns="2"
+            android:columnWidth="100dp"
+            android:gravity="center"
+            android:layout_margin="10dp"/>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

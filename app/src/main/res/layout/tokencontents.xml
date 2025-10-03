@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/tvmeternumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="meternumber"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/tvtoken"
+            android:text="token"
+            android:textIsSelectable="true"
+            android:layout_below="@+id/tvmeternumber"
+            android:layout_marginTop="10dp"
+            android:textSize="15sp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/tvunits"
+            android:text="units"
+            android:layout_below="@+id/tvtoken"
+            android:layout_marginTop="5dp"
+            android:textSize="15sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/tvstatus"
+            android:text="status"
+            android:layout_below="@+id/tvunits"
+            android:layout_marginTop="5dp"
+            android:textSize="15sp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/tvtime"
+            android:text="time"
+            android:layout_alignParentRight="true"
+            android:textSize="15sp"
+            android:layout_marginTop="5dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/tvphone"
+            android:text="phone number"
+            android:textIsSelectable="true"
+            android:layout_alignParentRight="true"
+            android:layout_below="@+id/tvtime"
+            android:textSize="15sp"
+            android:layout_marginTop="5dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/tvamount"
+            android:text="amount"
+            android:layout_alignParentRight="true"
+            android:layout_below="@+id/tvphone"
+            android:textSize="15sp"
+            android:layout_marginTop="5dp"/>
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/entercredits"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_below="@+id/tvamount"
+            android:onClick="entercredits"
+            android:text="Enter Credits"
+            android:textSize="15dp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2B592C"
+            android:layout_marginTop="8dp"/>
+    </RelativeLayout>
+
+</LinearLayout>
